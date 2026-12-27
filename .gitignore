@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+vendor/
+.next
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+out/
+target/
